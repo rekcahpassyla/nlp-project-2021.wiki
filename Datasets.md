@@ -6,4 +6,4 @@ We can:
 3. Find another project
 
 Here are some possible datasets:
-1. https://www.kaggle.com/rtatman/deceptive-opinion-spam-corpus
+1. https://www.kaggle.com/rtatman/deceptive-opinion-spam-corpus - this contains fake reviews that were generated from Mechanical Turk. 
