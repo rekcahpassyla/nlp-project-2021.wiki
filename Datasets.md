@@ -10,3 +10,7 @@ Here are some possible alternative datasets:
 2. http://shebuti.com/collective-opinion-spam-detection/ - I will get in touch with the person maintaining this and ask for it
    1. Someone already saved the dataset to https://drive.google.com/drive/folders/0B8JIKvhJUvRdfjBaaFB3TWQ1MEstQVpnb1ZDTUZkampJTUpQaEVZYVJmSUVZZS1xSkNJXzA
    2. https://medium.com/@zhiwei_zhang/yelp-review-classification-b2816d990429 is an example of something that uses this
+3. https://github.com/aayush210789/Deception-Detection-on-Amazon-reviews-dataset - specifically, https://github.com/aayush210789/Deception-Detection-on-Amazon-reviews-dataset/blob/master/amazon_reviews.txt
+   1. I have uploaded this at https://github.com/rekcahpassyla/nlp-project-2021/blob/main/datasets/amazon_reviews.txt and emailed the author to ask where it came from. 
+   2. This dataset has no user details whatsover so hopefully it should be good, but I also don't know who tagged the items as real or fake.
+   3. `__label1__` denotes fake and `__label2__` denotes real
