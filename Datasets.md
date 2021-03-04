@@ -1,3 +1,10 @@
+## Sarcasm detection datasets
+* While there is a big self-annotated Reddit corpus, I doubt we will be able to use it because it comes from social media.
+* https://www.kaggle.com/rmisra/news-headlines-dataset-for-sarcasm-detection has no user information so should be less triggering for the ethics board
+  - We can also collect our own from Newsthump and BBC (for example)
+
+
+## Fake reviews datasets
 Our original possibility, Bing Liu's datasets, was flagged as a potential ethics issue by the lecturers.
 
 We can:
