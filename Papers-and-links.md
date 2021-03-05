@@ -13,6 +13,7 @@
    * Good description of how they did feature extraction. Odd side note, I didn't realise that this paper was actually done on Malay and English texts until I read it. They get pretty good results from only doing feature extraction and SVM. 
    * The dataset for this is small - only 3000 items
 * [[https://link.springer.com/article/10.1007/s00521-020-05102-3]] - A transformer-based approach to irony and sarcasm detection
+   * Excellent description of drawbacks of previous studies
 * [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
    * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
 
