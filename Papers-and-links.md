@@ -12,6 +12,7 @@
 * [[https://www.researchgate.net/publication/320626851_Natural_language_processing_based_features_for_sarcasm_detection_An_investigation_using_bilingual_social_media_texts]] - Natural language processing based features for sarcasm detection: An investigation using bilingual social media texts
 * [[https://link.springer.com/article/10.1007/s00521-020-05102-3]] - A transformer-based approach to irony and sarcasm detection
 * [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
+   * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
