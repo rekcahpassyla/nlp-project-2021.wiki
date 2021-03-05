@@ -9,8 +9,12 @@
 * [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
 * [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
 * [[https://www.cs.utah.edu/~riloff/pdfs/official-emnlp13-sarcasm.pdf]] - Sarcasm as Contrast between a Positive Sentiment and Negative Situation
+* [[https://www.researchgate.net/publication/320626851_Natural_language_processing_based_features_for_sarcasm_detection_An_investigation_using_bilingual_social_media_texts]] - Natural language processing based features for sarcasm detection: An investigation using bilingual social media texts
+* [[https://link.springer.com/article/10.1007/s00521-020-05102-3]] - A transformer-based approach to irony and sarcasm detection
+* [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
 * [[https://www.kaggle.com/danofer/sarcasm]]
 * [[https://www.kaggle.com/tanumoynandy/sarcasm-detection-rnn-lstm]]
+* [[https://github.com/topics/sarcasm-detection]]
