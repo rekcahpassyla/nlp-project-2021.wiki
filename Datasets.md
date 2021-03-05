@@ -3,7 +3,7 @@
 * https://www.kaggle.com/rmisra/news-headlines-dataset-for-sarcasm-detection has no user information so should be less triggering for the ethics board
   - We can also collect our own from Newsthump and BBC (for example)
 * https://paperswithcode.com/dataset/isarcasm - this dataset was collected asking the authors explicitly to say whether it was sarcastic or not. It suggests that the authors knew their tweets would be used as data for NLP research, so not sure if this makes it ethically easier to get by
-
+* https://metatext.io/datasets/self-annotated-reddit-corpus-(sarc) - TBD whether this can be used pending ethics review
 
 ## Fake reviews datasets
 Our original possibility, Bing Liu's datasets, was flagged as a potential ethics issue by the lecturers.
