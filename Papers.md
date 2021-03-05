@@ -7,3 +7,4 @@
 * [[https://paperswithcode.com/paper/towards-multimodal-sarcasm-detection-an-1]] - Towards Multimodal Sarcasm Detection (An \_Obviously\_ Perfect Paper)
 * [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in
 * [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
+* [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
