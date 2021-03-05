@@ -11,6 +11,7 @@
 * [[https://www.cs.utah.edu/~riloff/pdfs/official-emnlp13-sarcasm.pdf]] - Sarcasm as Contrast between a Positive Sentiment and Negative Situation
 * [[https://www.researchgate.net/publication/320626851_Natural_language_processing_based_features_for_sarcasm_detection_An_investigation_using_bilingual_social_media_texts]] - Natural language processing based features for sarcasm detection: An investigation using bilingual social media texts
    * Good description of how they did feature extraction. Odd side note, I didn't realise that this paper was actually done on Malay and English texts until I read it. They get pretty good results from only doing feature extraction and SVM. 
+   * The dataset for this is small - only 3000 items
 * [[https://link.springer.com/article/10.1007/s00521-020-05102-3]] - A transformer-based approach to irony and sarcasm detection
 * [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
    * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
