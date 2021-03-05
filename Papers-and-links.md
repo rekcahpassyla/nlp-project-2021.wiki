@@ -5,7 +5,7 @@
 * [[https://paperswithcode.com/paper/magnets-for-sarcasm-making-sarcasm-detection]] - Magnets for Sarcasm: Making Sarcasm Detection Timely, Contextual and Very Personal
 * [[https://paperswithcode.com/paper/r-3-reverse-retrieve-and-rank-for-sarcasm]] - Reverse, Retrieve, and Rank for Sarcasm Generation with Commonsense Knowledge 
 * [[https://paperswithcode.com/paper/towards-multimodal-sarcasm-detection-an-1]] - Towards Multimodal Sarcasm Detection (An \_Obviously\_ Perfect Paper)
-* [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in
+* [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - CASCADE: Contextual Sarcasm Detection in Online Discussion Forums
 * [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
 * [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
 
