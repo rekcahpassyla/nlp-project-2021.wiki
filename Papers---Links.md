@@ -8,3 +8,8 @@
 * [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in
 * [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
 * [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
+
+# Examples
+* [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
+* [[https://www.kaggle.com/danofer/sarcasm]]
+* [[https://www.kaggle.com/tanumoynandy/sarcasm-detection-rnn-lstm]]
