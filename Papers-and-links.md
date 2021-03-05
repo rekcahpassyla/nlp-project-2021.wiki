@@ -8,6 +8,7 @@
 * [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - CASCADE: Contextual Sarcasm Detection in Online Discussion Forums
 * [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
 * [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
+* [[https://www.cs.utah.edu/~riloff/pdfs/official-emnlp13-sarcasm.pdf]] - Sarcasm as Contrast between a Positive Sentiment and Negative Situation
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
