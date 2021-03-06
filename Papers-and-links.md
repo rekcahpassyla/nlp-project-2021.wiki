@@ -18,7 +18,10 @@
    * Uses some derivative of BERT
 * [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
    * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
-
+* [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
+* [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
+   * Good listing of many different models, mostly based on BERT
+* [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
