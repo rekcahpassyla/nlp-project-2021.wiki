@@ -39,6 +39,8 @@ classification tasks."
       * Use these embeddings as the inputs for LSTM
    * https://github.com/salesforce/cove
 * [[https://www.aclweb.org/anthology/W18-0902.pdf]] - (2019) Linguistic Features of Sarcasm and Metaphor Production Quality
+   * I was hoping this one would give us ideas about how to extract features of sarcastic language
+   * But I'm not sure that their approach translates, as it involved human ranking of sarcastic images / text. 
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 * [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
    
