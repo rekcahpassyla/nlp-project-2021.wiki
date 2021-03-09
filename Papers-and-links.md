@@ -21,7 +21,7 @@
 * [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
 * [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
    * Good listing of many different models, mostly based on BERT
-* [[https://arxiv.org/pdf/1801.06146.pdf]] - Universal Language Model Fine-tuning for Text Classification
+* [[https://arxiv.org/pdf/1801.06146.pdf]] - (2018) Universal Language Model Fine-tuning for Text Classification
    * Was mentioned in lecture
    * Load pretrained model and only fine-tune a few weights
    * "The same 3-layer LSTM architecture—
