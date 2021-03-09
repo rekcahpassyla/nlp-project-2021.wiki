@@ -1,22 +1,22 @@
 # Sarcasm detection
-* [[https://arxiv.org/pdf/1911.03123.pdf]] - iSarcasm: A dataset of intended sarcasm
-* [[https://arxiv.org/pdf/1704.05579.pdf]] - A large self-annotated corpus for sarcasm
-* [[https://paperswithcode.com/paper/using-millions-of-emoji-occurrences-to-learn]] - Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm
-* [[https://paperswithcode.com/paper/magnets-for-sarcasm-making-sarcasm-detection]] - Magnets for Sarcasm: Making Sarcasm Detection Timely, Contextual and Very Personal
-* [[https://paperswithcode.com/paper/r-3-reverse-retrieve-and-rank-for-sarcasm]] - Reverse, Retrieve, and Rank for Sarcasm Generation with Commonsense Knowledge 
-* [[https://paperswithcode.com/paper/towards-multimodal-sarcasm-detection-an-1]] - Towards Multimodal Sarcasm Detection (An \_Obviously\_ Perfect Paper)
-* [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - CASCADE: Contextual Sarcasm Detection in Online Discussion Forums
-* [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - Sarcasm Detection using Hybrid Neural Network
-* [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - Modelling Context with User Embeddings for Sarcasm Detection in Social Media
-* [[https://www.cs.utah.edu/~riloff/pdfs/official-emnlp13-sarcasm.pdf]] - Sarcasm as Contrast between a Positive Sentiment and Negative Situation
-* [[https://www.researchgate.net/publication/320626851_Natural_language_processing_based_features_for_sarcasm_detection_An_investigation_using_bilingual_social_media_texts]] - Natural language processing based features for sarcasm detection: An investigation using bilingual social media texts
+* [[https://arxiv.org/pdf/1911.03123.pdf]] - (2020) iSarcasm: A dataset of intended sarcasm
+* [[https://arxiv.org/pdf/1704.05579.pdf]] - (2018) A large self-annotated corpus for sarcasm
+* [[https://paperswithcode.com/paper/using-millions-of-emoji-occurrences-to-learn]] - (2017) Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm
+* [[https://paperswithcode.com/paper/magnets-for-sarcasm-making-sarcasm-detection]] - (2017) Magnets for Sarcasm: Making Sarcasm Detection Timely, Contextual and Very Personal
+* [[https://paperswithcode.com/paper/r-3-reverse-retrieve-and-rank-for-sarcasm]] - (2020) Reverse, Retrieve, and Rank for Sarcasm Generation with Commonsense Knowledge 
+* [[https://paperswithcode.com/paper/towards-multimodal-sarcasm-detection-an-1]] - (2019) Towards Multimodal Sarcasm Detection (An \_Obviously\_ Perfect Paper)
+* [[https://paperswithcode.com/paper/cascade-contextual-sarcasm-detection-in]] - (2018) CASCADE: Contextual Sarcasm Detection in Online Discussion Forums
+* [[https://paperswithcode.com/paper/sarcasm-detection-using-hybrid-neural-network]] - (2019) Sarcasm Detection using Hybrid Neural Network
+* [[https://paperswithcode.com/paper/modelling-context-with-user-embeddings-for]] - (2016) Modelling Context with User Embeddings for Sarcasm Detection in Social Media
+* [[https://www.cs.utah.edu/~riloff/pdfs/official-emnlp13-sarcasm.pdf]] - (2013) Sarcasm as Contrast between a Positive Sentiment and Negative Situation
+* [[https://www.researchgate.net/publication/320626851_Natural_language_processing_based_features_for_sarcasm_detection_An_investigation_using_bilingual_social_media_texts]] - (2017) Natural language processing based features for sarcasm detection: An investigation using bilingual social media texts
    * Good description of how they did feature extraction. Odd side note, I didn't realise that this paper was actually done on Malay and English texts until I read it. They get pretty good results from only doing feature extraction and SVM. 
    * The dataset for this is small - only 3000 items
 * [[https://link.springer.com/article/10.1007/s00521-020-05102-3]] - A transformer-based approach to irony and sarcasm detection
    * Excellent description of drawbacks of previous studies
    * They say they are the first to use a method that requires minimal preprocessing or feature extraction
    * Uses some derivative of BERT
-* [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
+* [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - (2017) Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
    * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
 * [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
 * [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
