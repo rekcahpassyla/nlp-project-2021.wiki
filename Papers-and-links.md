@@ -45,3 +45,4 @@ classification tasks."
 * [[https://www.kaggle.com/danofer/sarcasm]]
 * [[https://www.kaggle.com/tanumoynandy/sarcasm-detection-rnn-lstm]]
 * [[https://github.com/topics/sarcasm-detection]]
+* [[https://ahmedhanibrahim.wordpress.com/2019/07/01/a-study-on-cove-context2vec-elmo-ulmfit-and-bert/]] - explains all the latest buzzwords
