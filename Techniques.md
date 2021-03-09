@@ -1,0 +1,2 @@
+# Deep Learning Techniques
+- https://www.researchgate.net/publication/333674740_Joint_learning_of_NNeXtVLAD_CNN_and_context_gating_for_micro-video_venue_classification Extension of NeXtVLAD. Adds nonlinearities and normalization
