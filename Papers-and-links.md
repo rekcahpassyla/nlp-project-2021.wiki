@@ -31,6 +31,12 @@ classification tasks."
    * They tested different sorts of fine tunings
    * [[https://github.com/fastai/fastai/blob/1381b32618b08a14f8e6a5b1b19efc0dd5fb88b6/nbs/examples/ulmfit.ipynb]]
    * [[https://github.com/jannenev/ulmfit-language-model]]
+* [[https://arxiv.org/pdf/1708.00107.pdf]] - Learned in Translation: Contextualized Word Vectors
+   * Starts with GloVe embeddings and then further transforms them to encode some kind of context (this is called the CoVe embedding)
+   * Final embedding for a word is the concatenation of the GloVe and CoVe embeddings
+   * For classification: 
+      * Generate new embeddings
+      * Use these embeddings as the inputs for LSTM
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 
 # Examples
