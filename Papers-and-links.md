@@ -37,6 +37,7 @@ classification tasks."
    * For classification: 
       * Generate new embeddings
       * Use these embeddings as the inputs for LSTM
+   * https://github.com/salesforce/cove
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 
 # Examples
