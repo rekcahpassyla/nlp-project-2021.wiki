@@ -38,7 +38,10 @@ classification tasks."
       * Generate new embeddings
       * Use these embeddings as the inputs for LSTM
    * https://github.com/salesforce/cove
+* [[https://www.aclweb.org/anthology/W18-0902.pdf]] - (2019) Linguistic Features of Sarcasm and Metaphor Production Quality
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
+* [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
+   
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
