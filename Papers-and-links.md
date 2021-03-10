@@ -71,7 +71,9 @@ Context using BERT
     * Same as previous- tried lots of different methods but not that much novel content. 
     * Hard to read because the language is garbled.
 * [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
-
+    * Ensembles of BERT variants using majority voting
+    * Ranked second in ACL 2020 Figlang sarcasm detection task
+   
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
 * [[https://www.kaggle.com/danofer/sarcasm]]
