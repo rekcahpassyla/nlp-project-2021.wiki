@@ -41,6 +41,18 @@ classification tasks."
 * [[https://www.aclweb.org/anthology/W18-0902.pdf]] - (2019) Linguistic Features of Sarcasm and Metaphor Production Quality
    * I was hoping this one would give us ideas about how to extract features of sarcastic language
    * But I'm not sure that their approach translates, as it involved human ranking of sarcastic images / text. 
+* [[https://www.aclweb.org/anthology/2020.figlang-1.2.pdf]] - (2020) Augmenting Data for Sarcasm Detection
+with Unlabeled Conversation Context
+   * "Context ensemble" method: Train multiple models with different context window sizes and take an ensemble
+   * Best performing model in sarcasm detection task for ACL Figlang 2020
+   * Also used data augmentation
+       1. Labelling the non-sarcastic context of all sentences before a sarcastic one, as non-sarcastic. (Thereby adding many negative examples)
+       2. Generating more sarcastic samples by translating into another language and back
+* [[https://www.aclweb.org/anthology/2020.figlang-1.5.pdf]] - (2020) Context-Driven Satirical Headline Generation
+    * This basically defines an algorithm for generating satirical news headlines
+    * The generated headlines were tested on humans and found to be funny by humans
+* [[https://www.aclweb.org/anthology/2020.figlang-1.6.pdf]] - (2020) Sarcasm Detection using Context Separators in Online Discourse
+    * They found that adding a separation token (separating target response from context) improved sarcasm detection
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 * [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
    
