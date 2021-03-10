@@ -78,6 +78,13 @@ Context using BERT
 * [[https://www.aclweb.org/anthology/2020.figlang-1.13/]] - (2020) Transformers on Sarcasm Detection with Context
     * More variations of BERT
     * Also quite hard to read because of poor English
+* [[https://www.aclweb.org/anthology/2020.figlang-1.15.pdf]] - (2020) Detecting Sarcasm in Conversation Context Using Transformer-Based Models
+    * Good description of how the data needs to be preprocessed
+    * Various LSTM-based models were tried but did not perform as well as BERT
+* [[https://www.aclweb.org/anthology/2020.figlang-1.36.pdf]] - (2020) Sarcasm Detection Using an Ensemble Approach
+    * Ensemble comprised LSTM, CNN-LSTM, SVM, MLP. 
+    * Some interesting features not used in any other paper were mentioned- number of certain punctuation symbols, stopword
+    * Ensembling was done by adaboost  
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
 * [[https://www.kaggle.com/danofer/sarcasm]]
