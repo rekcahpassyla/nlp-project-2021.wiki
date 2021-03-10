@@ -46,7 +46,7 @@ classification tasks."
 * [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
 
 ## Notes on sarcasm detection papers from ACL FigLang 2020
-* Master list: * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] 
+* Master list: [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] 
 
 * [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
    * Good listing of many different models, mostly based on BERT
@@ -70,10 +70,14 @@ with Unlabeled Conversation Context
 Context using BERT
     * Same as previous- tried lots of different methods but not that much novel content. 
     * Hard to read because the language is garbled.
-* [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
+* [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - (2020) Neural Sarcasm Detection using Conversation Context
     * Ensembles of BERT variants using majority voting
     * Ranked second in ACL 2020 Figlang sarcasm detection task
-   
+* [[https://www.aclweb.org/anthology/2020.figlang-1.12.pdf]] - (2020) Context-Aware Sarcasm Detection Using BERT
+    * BERT with varying context widths
+* [[https://www.aclweb.org/anthology/2020.figlang-1.13/]] - (2020) Transformers on Sarcasm Detection with Context
+    * More variations of BERT
+    * Also quite hard to read because of poor English
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
 * [[https://www.kaggle.com/danofer/sarcasm]]
