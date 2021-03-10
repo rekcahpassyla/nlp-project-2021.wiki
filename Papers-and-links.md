@@ -53,6 +53,8 @@ with Unlabeled Conversation Context
     * The generated headlines were tested on humans and found to be funny by humans
 * [[https://www.aclweb.org/anthology/2020.figlang-1.6.pdf]] - (2020) Sarcasm Detection using Context Separators in Online Discourse
     * They found that adding a separation token (separating target response from context) improved sarcasm detection
+* [[https://www.aclweb.org/anthology/2020.figlang-1.8.pdf]] - (2020) C-Net: Contextual Network for Sarcasm Detection
+    * Train N BERT models (N being the number of sentences in the context) and merge the probability (sarcastic / not sarcastic) of those models to get a final probability value of sarcasm in the output
 * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
 * [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
    
