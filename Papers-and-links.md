@@ -18,9 +18,7 @@
    * Uses some derivative of BERT
 * [[https://www.researchgate.net/publication/319620213_Detection_of_Sarcasm_in_Text_Data_using_Deep_Convolutional_Neural_Networks]] - (2017) Detection of Sarcasm in Text Data using Deep Convolutional Neural Networks
    * The language is this one is a bit garbled but the content is good - good analysis of what linguistic features actually denote sarcasm
-* [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
-* [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
-   * Good listing of many different models, mostly based on BERT
+
 * [[https://arxiv.org/pdf/1801.06146.pdf]] - (2018) Universal Language Model Fine-tuning for Text Classification
    * Was mentioned in lecture
    * Load pretrained model and only fine-tune a few weights
@@ -41,6 +39,16 @@ classification tasks."
 * [[https://www.aclweb.org/anthology/W18-0902.pdf]] - (2019) Linguistic Features of Sarcasm and Metaphor Production Quality
    * I was hoping this one would give us ideas about how to extract features of sarcastic language
    * But I'm not sure that their approach translates, as it involved human ranking of sarcastic images / text. 
+
+
+
+* [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
+
+# Notes on sarcasm detection papers from ACL FigLang 2020
+* Master list: * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] 
+
+* [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
+   * Good listing of many different models, mostly based on BERT
 * [[https://www.aclweb.org/anthology/2020.figlang-1.2.pdf]] - (2020) Augmenting Data for Sarcasm Detection
 with Unlabeled Conversation Context
    * "Context ensemble" method: Train multiple models with different context window sizes and take an ensemble
@@ -55,9 +63,7 @@ with Unlabeled Conversation Context
     * They found that adding a separation token (separating target response from context) improved sarcasm detection
 * [[https://www.aclweb.org/anthology/2020.figlang-1.8.pdf]] - (2020) C-Net: Contextual Network for Sarcasm Detection
     * Train N BERT models (N being the number of sentences in the context) and merge the probability (sarcastic / not sarcastic) of those models to get a final probability value of sarcasm in the output
-* [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] - master list of papers from Association for Computational Linguistics conference on Figurative Language 2020
-* [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
-   
+* [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
 
 # Examples
 * [[https://www.kaggle.com/madz2000/sarcasm-detection-with-glove-word2vec-83-accuracy]]
