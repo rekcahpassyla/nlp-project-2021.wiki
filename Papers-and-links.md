@@ -1,4 +1,5 @@
 # Sarcasm detection
+## Non-ACL papers
 * [[https://arxiv.org/pdf/1911.03123.pdf]] - (2020) iSarcasm: A dataset of intended sarcasm
 * [[https://arxiv.org/pdf/1704.05579.pdf]] - (2018) A large self-annotated corpus for sarcasm
 * [[https://paperswithcode.com/paper/using-millions-of-emoji-occurrences-to-learn]] - (2017) Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm
@@ -44,7 +45,7 @@ classification tasks."
 
 * [[https://www.aclweb.org/anthology/volumes/W18-09/]] - master list of papers from ACL conference on figurative language processing 2019
 
-# Notes on sarcasm detection papers from ACL FigLang 2020
+## Notes on sarcasm detection papers from ACL FigLang 2020
 * Master list: * [[https://dblp.org/db/conf/acl-figlang/acl-figlang2020.html]] 
 
 * [[https://www.aclweb.org/anthology/2020.figlang-1.1.pdf]] - A Report on the 2020 Sarcasm Detection Shared Task
@@ -63,6 +64,11 @@ with Unlabeled Conversation Context
     * They found that adding a separation token (separating target response from context) improved sarcasm detection
 * [[https://www.aclweb.org/anthology/2020.figlang-1.8.pdf]] - (2020) C-Net: Contextual Network for Sarcasm Detection
     * Train N BERT models (N being the number of sentences in the context) and merge the probability (sarcastic / not sarcastic) of those models to get a final probability value of sarcasm in the output
+* [[https://www.aclweb.org/anthology/2020.figlang-1.9.pdf]] - (2020) Applying Transformers and Aspect-based Sentiment Analysis approaches on Sarcasm Detection
+    * Authors threw every possible model at the problem, with mixed results. 
+* * [[https://www.aclweb.org/anthology/2020.figlang-1.10.pdf]] - (2020) Sarcasm Identification and Detection in Conversion
+Context using BERT
+    * Same as previous- tried lots of different methods but not that much novel content. 
 * [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
 
 # Examples
