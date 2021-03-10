@@ -69,6 +69,7 @@ with Unlabeled Conversation Context
 * * [[https://www.aclweb.org/anthology/2020.figlang-1.10.pdf]] - (2020) Sarcasm Identification and Detection in Conversion
 Context using BERT
     * Same as previous- tried lots of different methods but not that much novel content. 
+    * Hard to read because the language is garbled.
 * [[https://www.aclweb.org/anthology/2020.figlang-1.11.pdf]] - Neural Sarcasm Detection using Conversation Context
 
 # Examples
